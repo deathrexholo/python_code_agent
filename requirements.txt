@@ -1,0 +1,22 @@
+# Core dependencies for Python Code Agent
+# These will be refined as implementation progresses
+
+# For natural language processing (future use)
+# nltk>=3.8
+# spacy>=3.4
+
+# For code parsing and analysis
+ast-tools>=0.1.0
+
+# For testing framework
+pytest>=7.0.0
+pytest-cov>=4.0.0
+
+# For code formatting and linting
+black>=22.0.0
+flake8>=5.0.0
+mypy>=1.0.0
+
+# For development
+setuptools>=65.0.0
+wheel>=0.37.0
